@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — FocusFlow</title>
+    <meta name="description" content="FocusFlow privacy policy. 100% on-device. No tracking, no analytics, no accounts required.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero hero-compact">
+        <nav class="nav">
+            <a href="index.html" class="logo">
+                <span class="logo-ring"></span>
+                <span>FocusFlow</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html#features">Features</a>
+                <a href="support.html">Support</a>
+                <a href="privacy.html" class="active">Privacy</a>
+            </div>
+        </nav>
+        <div class="hero-content">
+            <div class="badge">Privacy Policy</div>
+            <h1>Your data stays on your Mac.</h1>
+            <p class="hero-sub">FocusFlow is built around a simple principle: the app should never know more about you than it strictly needs to do its job.</p>
+            <p class="hero-meta">Last updated: April 5, 2026</p>
+        </div>
+    </header>
+
+    <section class="content">
+        <div class="container narrow">
+
+            <h2>Summary (the short version)</h2>
+            <ul class="checklist">
+                <li>✅ FocusFlow does <strong>not</strong> collect, transmit or store any personal data on our servers.</li>
+                <li>✅ FocusFlow does <strong>not</strong> use analytics, telemetry, advertising SDKs or third-party trackers.</li>
+                <li>✅ FocusFlow does <strong>not</strong> require an account to function.</li>
+                <li>✅ All your data — goals, Pomodoro sessions, focus scores — stays on your Mac.</li>
+                <li>✅ Calendar events are read locally via Apple's EventKit framework and never leave your device.</li>
+                <li>✅ Spotify integration is optional and uses Spotify's own OAuth2 PKCE flow; we never see your Spotify password.</li>
+            </ul>
+
+            <h2>1. Who we are</h2>
+            <p>FocusFlow is an independent Mac application developed by Daniel Gutierrez ("we", "us", "our"). You can reach us at <a href="mailto:danielgudu22@gmail.com">danielgudu22@gmail.com</a>.</p>
+
+            <h2>2. What data FocusFlow handles</h2>
+
+            <h3>2.1 Data stored locally on your Mac</h3>
+            <p>The following data is created and stored <strong>exclusively on your device</strong> using Apple's SwiftData and UserDefaults frameworks. It never leaves your Mac:</p>
+            <ul>
+                <li>Daily goals you create (text, emoji, completion status)</li>
+                <li>Pomodoro session history (start time, duration, phase)</li>
+                <li>Weekly summaries and daily Focus Score</li>
+                <li>App preferences and settings</li>
+                <li>List of domains you've added to the distraction list</li>
+            </ul>
+
+            <h3>2.2 Calendar data</h3>
+            <p>If you grant Calendar permission, FocusFlow reads your calendar events using Apple's <strong>EventKit</strong> framework to:</p>
+            <ul>
+                <li>Warn you before upcoming meetings</li>
+                <li>Suggest focus windows around your schedule</li>
+                <li>Optionally drop "Deep Work" events into your calendar (only if you enable this feature)</li>
+            </ul>
+            <p>Calendar data is processed entirely on your Mac. It is never transmitted to us or to any third party. You can revoke Calendar access at any time in <strong>System Settings → Privacy &amp; Security → Calendars</strong>.</p>
+
+            <h3>2.3 Music service integrations (optional)</h3>
+            <p>FocusFlow offers optional integrations with Spotify, Apple Music and YouTube Music to show now-playing information and control playback.</p>
+
+            <p><strong>Spotify:</strong> If you connect Spotify, FocusFlow uses the official Spotify Web API with OAuth2 PKCE authentication. Spotify may receive API requests from the app. FocusFlow stores your Spotify access token in memory only — it is discarded when you quit the app. We never see your Spotify password. Spotify's own privacy policy applies to data Spotify receives: <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener">spotify.com/legal/privacy-policy</a>.</p>
+
+            <p><strong>Apple Music:</strong> FocusFlow launches Apple Music via system URL schemes. It does not access your Apple Music library or account.</p>
+
+            <p><strong>YouTube Music:</strong> FocusFlow opens curated playlists in your browser. It does not access your YouTube or Google account.</p>
+
+            <h3>2.4 Notifications</h3>
+            <p>FocusFlow uses Apple's <strong>UserNotifications</strong> framework to alert you when sessions complete or meetings approach. Notifications are generated entirely on-device.</p>
+
+            <h3>2.5 AppleScript / Apple Events</h3>
+            <p>FocusFlow may use Apple Events to read "now playing" metadata from the Spotify and Music apps so it can display the current track. No data is sent off-device.</p>
+
+            <h2>3. What data FocusFlow does NOT collect</h2>
+            <ul>
+                <li>❌ No name, email, phone number or user profile data</li>
+                <li>❌ No IP addresses, device identifiers or advertising IDs</li>
+                <li>❌ No usage analytics, crash reports (beyond what Apple offers opt-in at the OS level), or telemetry</li>
+                <li>❌ No location data</li>
+                <li>❌ No browsing history</li>
+                <li>❌ No contacts, photos, files or other personal content</li>
+            </ul>
+
+            <h2>4. Data sharing</h2>
+            <p>We do not share, sell, rent, or transfer any data to third parties — because we don't have any data to share. Your information never reaches our servers.</p>
+
+            <h2>5. Children's privacy</h2>
+            <p>FocusFlow is rated 4+ and does not collect data from anyone, including children under 13. The app is safe for all ages.</p>
+
+            <h2>6. Security</h2>
+            <p>Because your data stays on your Mac, its security is governed by your macOS user account and FileVault settings. We recommend enabling FileVault disk encryption. Spotify tokens live only in RAM and are cleared when the app quits.</p>
+
+            <h2>7. Your rights</h2>
+            <p>You have complete control over your data at all times:</p>
+            <ul>
+                <li><strong>Access:</strong> All data is visible inside the app.</li>
+                <li><strong>Deletion:</strong> Use Settings → Data → Reset all stats, or simply delete the app to remove all data.</li>
+                <li><strong>Calendar access:</strong> Revoke anytime in System Settings → Privacy &amp; Security.</li>
+                <li><strong>Spotify disconnect:</strong> Use the Disconnect button in the Music tab.</li>
+            </ul>
+
+            <h2>8. Changes to this policy</h2>
+            <p>If we ever change how FocusFlow handles data, we will update this page and change the "Last updated" date at the top. Material changes will be announced in the app's "What's New" section.</p>
+
+            <h2>9. Contact</h2>
+            <p>Questions about privacy? Email <a href="mailto:danielgudu22@gmail.com?subject=FocusFlow%20Privacy%20Question">danielgudu22@gmail.com</a>. We reply within 48 hours.</p>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo">
+                        <span class="logo-ring"></span>
+                        <span>FocusFlow</span>
+                    </div>
+                    <p class="footer-tag">Deep work from your menu bar.</p>
+                </div>
+                <div>
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="index.html#features">Features</a></li>
+                        <li><a href="support.html">Support</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:danielgudu22@gmail.com">danielgudu22@gmail.com</a></li>
+                        <li><a href="https://github.com/dgutierrezd" target="_blank" rel="noopener">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copyright">© 2026 Daniel Gutierrez. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
